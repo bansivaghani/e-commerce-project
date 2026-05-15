@@ -1,0 +1,10 @@
+*.mp4
+*.zip
+*.rar
+*.sql
+videos/
+uploads/
+tmp/
+cache/
+node_modules/
+vendor/
